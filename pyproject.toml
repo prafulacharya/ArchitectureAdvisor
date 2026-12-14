@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "architecture-advisor"
+version = "0.1.0"
+description = "Architecture Advisor Agent for Embitel Digital Solutions: design new projects and review or scale existing ones."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []  # Provider SDKs are added once an AI service is chosen.
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+architecture-advisor = "architecture_advisor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
